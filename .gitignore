@@ -1,0 +1,5 @@
+# Arduino IDE temporals
+*.json
+*.pyc
+.build/
+Build/
